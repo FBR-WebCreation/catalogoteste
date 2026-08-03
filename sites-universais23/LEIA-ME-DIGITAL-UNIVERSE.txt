@@ -1,0 +1,21 @@
+FBR WEBCREATION — DIGITAL UNIVERSE
+
+FUNCIONAMENTO
+- O usuário entra em um universo renderizado em Canvas.
+- Cada planeta representa um projeto real.
+- Arraste com mouse ou toque para explorar.
+- Use a roda do mouse para aproximar ou afastar.
+- Clique em um planeta para viajar até o projeto.
+- O projeto abre como um mundo completo, com descrição, tags e prévia funcional.
+- Use “Voltar ao universo” para retornar ao mapa espacial.
+- No celular existem controles direcionais.
+
+PUBLICAÇÃO
+- Envie a pasta sites-universais inteira.
+- Netlify: arraste a pasta no painel.
+- Hostinger/GoDaddy/cPanel: envie o conteúdo para public_html.
+- Arquivo inicial: index.html.
+
+OBSERVAÇÃO
+As imagens externas de fundo usam URLs do Unsplash e precisam de internet.
+Os projetos internos estão incluídos no pacote.

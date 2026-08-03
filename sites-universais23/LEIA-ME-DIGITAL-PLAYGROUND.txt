@@ -1,0 +1,12 @@
+FBR WEBCREATION — DIGITAL PLAYGROUND
+
+CONCEITO
+Portfólio em tela cheia, com projetos apresentados como experiências individuais.
+Não utiliza cards tradicionais.
+
+PUBLICAÇÃO
+Netlify: arraste a pasta sites-universais inteira.
+Hostinger/GoDaddy/cPanel: envie todo o conteúdo para public_html.
+Arquivo inicial: index.html.
+
+Todos os sites demonstrativos continuam dentro das pastas numeradas.

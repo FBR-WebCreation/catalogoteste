@@ -1,0 +1,7 @@
+PORTFÓLIO FBR WEBCREATION — REDESIGN
+
+Abra index.html para visualizar.
+A logo transparente está em assets/fbr-logo-transparente.png.
+Todos os projetos demonstrativos permanecem dentro das pastas numeradas.
+Para publicar na Netlify, arraste a pasta sites-universais inteira.
+Na Hostinger/GoDaddy/cPanel, envie o conteúdo da pasta para public_html.

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UrbanStep — Tênis e Calçados</title>
+  <meta name="description" content="Loja moderna de calçados com marcas famosas, lançamentos, ofertas e compra rápida pelo WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">Frete grátis acima de R$ 399 • 5% OFF no Pix • Troca fácil</div>
+
+  <header class="header">
+    <a class="brand" href="#inicio"><span>URBAN</span>STEP</a>
+    <nav class="nav" id="nav">
+      <a href="#novidades">Novidades</a>
+      <a href="#marcas">Marcas</a>
+      <a href="#catalogo">Masculino</a>
+      <a href="#catalogo">Feminino</a>
+      <a href="#catalogo">Infantil</a>
+      <a href="#ofertas">Ofertas</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Buscar">⌕</button>
+      <button class="icon-btn" id="wishlistBtn" aria-label="Favoritos">♡ <span id="wishCount">0</span></button>
+      <button class="cart-btn" id="cartBtn">Sacola <span id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuBtn">☰</button>
+    </div>
+  </header>
+
+  <div class="search-panel" id="searchPanel">
+    <input id="globalSearch" type="search" placeholder="Busque por tênis, marca ou categoria..." />
+    <button id="closeSearch">Fechar</button>
+  </div>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">NOVA COLEÇÃO 2026</span>
+        <h1>Seu próximo passo começa aqui.</h1>
+        <p>Os modelos mais desejados das principais marcas, com seleção premium, compra segura e entrega para todo o Brasil.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#catalogo">Comprar agora</a>
+          <a class="btn ghost" href="#novidades">Ver lançamentos</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>+30</strong><span>marcas</span></div>
+          <div><strong>10x</strong><span>sem juros</span></div>
+          <div><strong>24h</strong><span>envio rápido</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-shape"></div>
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=85" alt="Tênis esportivo em destaque" />
+        <div class="hero-card">
+          <span>Lançamento</span>
+          <strong>Performance & estilo</strong>
+          <small>A partir de R$ 399,90</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="brands" id="marcas">
+      <div class="section-head compact">
+        <div>
+          <span class="eyebrow">ESCOLHA SUA MARCA</span>
+          <h2>Grandes nomes, um só lugar.</h2>
+        </div>
+      </div>
+      <div class="brand-grid">
+        <button data-brand="Nike">NIKE</button>
+        <button data-brand="Adidas">ADIDAS</button>
+        <button data-brand="Puma">PUMA</button>
+        <button data-brand="New Balance">NEW BALANCE</button>
+        <button data-brand="Vans">VANS</button>
+        <button data-brand="Converse">CONVERSE</button>
+      </div>
+    </section>
+
+    <section class="feature-strip">
+      <article><span>01</span><div><strong>Produtos selecionados</strong><small>Curadoria das marcas mais desejadas</small></div></article>
+      <article><span>02</span><div><strong>Compra protegida</strong><small>Atendimento humano e pagamento seguro</small></div></article>
+      <article><span>03</span><div><strong>Troca descomplicada</strong><small>Até 7 dias após o recebimento</small></div></article>
+    </section>
+
+    <section class="catalog" id="catalogo">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">CATÁLOGO</span>
+          <h2>Encontre o seu novo favorito.</h2>
+        </div>
+        <p>Explore modelos casuais, esportivos, urbanos e clássicos.</p>
+      </div>
+
+      <div class="filters">
+        <div class="filter-group">
+          <button class="filter active" data-category="Todos">Todos</button>
+          <button class="filter" data-category="Casual">Casual</button>
+          <button class="filter" data-category="Corrida">Corrida</button>
+          <button class="filter" data-category="Skate">Skate</button>
+          <button class="filter" data-category="Lifestyle">Lifestyle</button>
+        </div>
+        <select id="sortSelect">
+          <option value="featured">Mais relevantes</option>
+          <option value="low">Menor preço</option>
+          <option value="high">Maior preço</option>
+          <option value="new">Lançamentos</option>
+        </select>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="banner" id="novidades">
+      <div>
+        <span class="eyebrow light">DROP DA SEMANA</span>
+        <h2>Modelos que viram referência.</h2>
+        <p>Novas cores, novas silhuetas e os clássicos que nunca saem de cena.</p>
+        <a class="btn light-btn" href="#catalogo">Descobrir coleção</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1200&q=85" alt="Coleção de tênis urbanos" />
+    </section>
+
+    <section class="offers" id="ofertas">
+      <div class="offer-card dark">
+        <span>OUTLET</span>
+        <h3>Até 40% OFF</h3>
+        <p>Últimos pares e numerações selecionadas.</p>
+        <a href="#catalogo">Ver ofertas →</a>
+      </div>
+      <div class="offer-card bright">
+        <span>CLUBE URBANSTEP</span>
+        <h3>Benefícios exclusivos</h3>
+        <p>Receba lançamentos, cupons e condições especiais.</p>
+        <button id="clubBtn">Quero participar →</button>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div>
+        <span class="eyebrow">FIQUE POR DENTRO</span>
+        <h2>Novidades direto no seu WhatsApp.</h2>
+      </div>
+      <form id="newsletterForm">
+        <input type="text" id="newsName" placeholder="Seu nome" required>
+        <input type="tel" id="newsPhone" placeholder="Seu WhatsApp" required>
+        <button class="btn primary" type="submit">Cadastrar</button>
+      </form>
+    </section>
+  </main>
+
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-head">
+      <div><span class="eyebrow">SUA SACOLA</span><h3>Produtos selecionados</h3></div>
+      <button id="closeCart">×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="subtotal"><span>Subtotal</span><strong id="cartTotal">R$ 0,00</strong></div>
+      <button class="btn primary full" id="checkoutBtn">Finalizar pelo WhatsApp</button>
+      <small>O frete será calculado no atendimento.</small>
+    </div>
+  </aside>
+
+  <aside class="drawer" id="wishDrawer">
+    <div class="drawer-head">
+      <div><span class="eyebrow">FAVORITOS</span><h3>Sua seleção</h3></div>
+      <button id="closeWish">×</button>
+    </div>
+    <div id="wishItems" class="cart-items"></div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <div class="modal" id="clubModal">
+    <button class="modal-close" id="closeClub">×</button>
+    <span class="eyebrow">CLUBE URBANSTEP</span>
+    <h3>Entre para o clube</h3>
+    <p>Cadastre-se para receber cupons e lançamentos.</p>
+    <input type="text" placeholder="Seu nome">
+    <input type="email" placeholder="Seu e-mail">
+    <button class="btn primary full">Cadastrar</button>
+  </div>
+
+  <a class="whatsapp-float" href="https://wa.me/5511990034966" target="_blank" aria-label="WhatsApp">WhatsApp</a>
+
+  <footer>
+    <div>
+      <a class="brand footer-brand" href="#inicio"><span>URBAN</span>STEP</a>
+      <p>Calçados para quem transforma cada passo em atitude.</p>
+    </div>
+    <div><strong>Comprar</strong><a href="#catalogo">Masculino</a><a href="#catalogo">Feminino</a><a href="#catalogo">Infantil</a></div>
+    <div><strong>Ajuda</strong><a href="#">Trocas e devoluções</a><a href="#">Entrega</a><a href="#">Formas de pagamento</a></div>
+    <div><strong>Atendimento</strong><span>(11) 99003-4966</span><span>Seg. a sáb., 9h às 18h</span></div>
+    <div class="footer-bottom">© 2026 UrbanStep. Projeto demonstrativo. Marcas citadas pertencem aos seus respectivos titulares.</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

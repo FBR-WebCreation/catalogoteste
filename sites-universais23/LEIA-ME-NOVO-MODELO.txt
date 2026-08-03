@@ -1,0 +1,11 @@
+FBR WEBCREATION — NOVO MODELO DE PORTFÓLIO
+
+Este projeto foi reformulado do zero com uma estética editorial contemporânea.
+
+PUBLICAÇÃO:
+- Netlify: arraste a pasta sites-universais inteira.
+- Hostinger/GoDaddy/cPanel: envie o conteúdo para public_html.
+- Arquivo inicial: index.html.
+
+Todos os sites demonstrativos estão preservados nas pastas numeradas.
+Logo transparente: assets/fbr-logo-transparente.png.

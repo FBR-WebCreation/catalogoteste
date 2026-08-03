@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calixto's — restaurante, café da manhã e bolos com alma nordestina.">
+  <title>Calixto's | Sabor do Nordeste</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="cordel-strip">✦ CAFÉ QUENTINHO • COMIDA DE VERDADE • BOLO FEITO COM CARINHO ✦</div>
+  <header class="header">
+    <a href="#inicio" class="brand" aria-label="Calixto's início">
+      <span class="brand-sun">☀</span>
+      <span><strong>Calixto’s</strong><small>Sabores do Nordeste</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+    <nav class="nav">
+      <a href="#historia">Nossa história</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#cafe">Café da manhã</a>
+      <a href="#bolos">Bolos</a>
+      <a class="espeto-link" href="espeto.html">Espeto Calixto’s</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="hero-copy reveal">
+        <span class="stamp">Ô lugar arretado!</span>
+        <h1>Comida com afeto,<br><em>tempero nordestino</em><br>e mesa cheia.</h1>
+        <p>No Calixto’s tem café da manhã caprichado, almoço de sustança, bolo artesanal e aquele atendimento que faz você se sentir em casa.</p>
+        <div class="hero-actions">
+          <a class="btn btn-sun" href="#cardapio">Ver o cardápio</a>
+          <a class="btn btn-outline" href="https://wa.me/5511990034966" target="_blank">Pedir no WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-art reveal" aria-label="Composição de pratos nordestinos">
+        <div class="sun-disc"></div>
+        <div class="photo-frame main-photo"><span>Café, cuscuz e sabor de casa</span></div>
+        <div class="mini-card card-one">☕ Café passado na hora</div>
+        <div class="mini-card card-two">🍰 Bolos para celebrar</div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Destaques">
+      <div>☀ CUSCUZ • TAPIOCA • CAFÉ COADO • PRATOS EXECUTIVOS • BOLOS ARTESANAIS • SUCOS NATURAIS • ☀</div>
+    </section>
+
+    <section class="section story" id="historia">
+      <div class="story-illustration reveal">
+        <div class="woodcut-box">
+          <span class="big-icon">🌵</span>
+          <p>Receita boa é aquela que junta gente.</p>
+        </div>
+      </div>
+      <div class="section-copy reveal">
+        <span class="kicker">Nossa história</span>
+        <h2>Um cantinho feito para comer bem e demorar na conversa.</h2>
+        <p>O Calixto’s mistura a simplicidade da cozinha de casa com referências do Nordeste brasileiro: fartura, cor, hospitalidade e muito sabor.</p>
+        <p>Durante o dia, servimos café da manhã, almoço e bolos. À noite e em datas especiais, a brasa ganha destaque no <strong>Espeto Calixto’s</strong>, com uma página e cardápio próprios.</p>
+        <a class="text-link" href="espeto.html">Conhecer o Espeto Calixto’s →</a>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="cardapio">
+      <div class="section-title reveal">
+        <span class="kicker">Cardápio do dia</span>
+        <h2>Escolha seu pedido, meu rei.</h2>
+        <p>Busque, filtre e envie seu pedido completo pelo WhatsApp.</p>
+      </div>
+      <div class="menu-controls reveal">
+        <input id="searchInput" type="search" placeholder="Buscar tapioca, bolo, almoço..." aria-label="Buscar no cardápio">
+        <div class="filters">
+          <button class="filter active" data-filter="todos">Tudo</button>
+          <button class="filter" data-filter="cafe">Café</button>
+          <button class="filter" data-filter="almoco">Almoço</button>
+          <button class="filter" data-filter="bolo">Bolos</button>
+          <button class="filter" data-filter="bebida">Bebidas</button>
+        </div>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="section breakfast" id="cafe">
+      <div class="breakfast-card reveal">
+        <span class="kicker">Bom dia, Nordeste!</span>
+        <h2>Café da manhã com cheiro de casa.</h2>
+        <p>Cuscuz amanteigado, tapioca, pão na chapa, café coado e combinações para começar o dia sem pressa.</p>
+        <div class="chips"><span>Todos os dias</span><span>Das 6h30 às 10h30</span><span>Para comer aqui ou levar</span></div>
+        <a class="btn btn-dark" href="https://wa.me/5511990034966?text=Olá!%20Quero%20pedir%20o%20café%20da%20manhã%20do%20Calixto's." target="_blank">Pedir café da manhã</a>
+      </div>
+      <div class="breakfast-photo reveal"></div>
+    </section>
+
+    <section class="section cakes" id="bolos">
+      <div class="cakes-photo reveal"><span>Feitos para aniversários, cafés e encontros</span></div>
+      <div class="section-copy reveal">
+        <span class="kicker">Bolos do Calixto’s</span>
+        <h2>Bolo bonito, fofinho e com gosto de quero mais.</h2>
+        <p>Escolha o sabor, o tamanho e conte para a gente como será a comemoração. Fazemos bolos caseiros e bolos sob encomenda.</p>
+        <ul class="check-list"><li>Sabores tradicionais e especiais</li><li>Tamanhos para pequenas e grandes festas</li><li>Encomenda prática pelo WhatsApp</li></ul>
+        <button class="btn btn-sun" data-open-cake>Encomendar um bolo</button>
+      </div>
+    </section>
+
+    <section class="section espeto-banner">
+      <div class="espeto-copy reveal">
+        <span class="kicker light">Uma casa, duas experiências</span>
+        <h2>Quando a brasa acende,<br>é hora do Espeto Calixto’s.</h2>
+        <p>Espetos, combos, acompanhamentos e aquele clima bom de fim de tarde.</p>
+        <a class="btn btn-fire" href="espeto.html">Entrar no Espeto Calixto’s</a>
+      </div>
+      <div class="flame-mark reveal">🔥</div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="section-title reveal"><span class="kicker">Chegue mais</span><h2>Tem sempre um lugar na mesa.</h2></div>
+      <div class="contact-grid reveal">
+        <article><strong>📍 Endereço</strong><p>Rua Exemplo, 123 — São Paulo/SP</p></article>
+        <article><strong>🕒 Horários</strong><p>Seg. a sáb.: 6h30 às 22h<br>Dom.: 7h às 16h</p></article>
+        <article><strong>📱 Pedidos e reservas</strong><p><a href="https://wa.me/5511990034966" target="_blank">(11) 99003-4966</a></p></article>
+      </div>
+    </section>
+  </main>
+
+  <button class="cart-fab" id="cartFab" aria-label="Abrir carrinho">🧺 <span id="cartCount">0</span></button>
+  <aside class="cart" id="cart" aria-hidden="true">
+    <div class="cart-head"><div><small>Seu pedido</small><h3>Cesta do Calixto’s</h3></div><button id="closeCart" aria-label="Fechar">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="checkout-fields">
+      <input id="customerName" placeholder="Seu nome">
+      <select id="deliveryType"><option value="Retirada">Retirada no local</option><option value="Entrega">Entrega</option></select>
+      <input id="address" placeholder="Endereço para entrega" class="hidden">
+      <select id="payment"><option>Pix</option><option>Dinheiro</option><option>Cartão</option></select>
+      <textarea id="notes" placeholder="Observações do pedido"></textarea>
+    </div>
+    <div class="cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+    <button class="btn btn-whatsapp" id="checkoutBtn">Enviar pedido pelo WhatsApp</button>
+  </aside>
+
+  <dialog id="cakeDialog">
+    <button class="dialog-close" data-close-cake>×</button>
+    <span class="kicker">Encomenda de bolo</span>
+    <h2>Conte como será sua comemoração</h2>
+    <input id="cakeName" placeholder="Seu nome">
+    <input id="cakeDate" type="date">
+    <select id="cakeFlavor"><option>Bolo de chocolate</option><option>Bolo de milho</option><option>Bolo de cenoura</option><option>Red velvet</option><option>Outro sabor</option></select>
+    <select id="cakeSize"><option>Pequeno — até 10 pessoas</option><option>Médio — até 20 pessoas</option><option>Grande — até 35 pessoas</option></select>
+    <textarea id="cakeDetails" placeholder="Tema, decoração e outros detalhes"></textarea>
+    <button class="btn btn-sun" id="cakeSend">Enviar orçamento</button>
+  </dialog>
+
+  <footer><strong>Calixto’s</strong><span>Restaurante, café e bolos com alma nordestina.</span><small>© 2026 Calixto’s.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>

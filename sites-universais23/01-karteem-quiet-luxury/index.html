@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Karteem — personalizados premium para festas, aniversários e celebrações inesquecíveis." />
+  <title>Karteem | Personalizados para celebrar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Karteem - página inicial">
+      <span class="brand-mark">K</span>
+      <span class="brand-name">Karteem</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">Menu</button>
+
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#colecoes">Coleções</a>
+      <a href="#parceiros">Parceiros</a>
+      <a href="onde-estamos.html">Onde estamos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Personalizados para momentos únicos</span>
+        <h1>Detalhes que transformam aniversários em memórias.</h1>
+        <p>
+          Criamos personalizados com acabamento refinado, identidade visual harmônica
+          e produção cuidadosa para festas infantis, adultas e celebrações especiais.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#parceiros">Solicitar atendimento</a>
+          <a class="button button-text" href="#colecoes">Conhecer a Karteem</a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" aria-label="Composição decorativa de aniversário">
+        <div class="visual-card visual-card-main">
+          <span class="mini-label">Coleção Essencial</span>
+          <strong>Festa com identidade</strong>
+          <p>Papelaria, lembranças e detalhes feitos para combinar.</p>
+        </div>
+        <div class="visual-orb orb-one"></div>
+        <div class="visual-orb orb-two"></div>
+        <div class="visual-tag">Feito sob medida</div>
+      </div>
+    </section>
+
+    <section class="manifesto section" id="sobre">
+      <div class="section-label">Manifesto</div>
+      <div class="manifesto-content reveal">
+        <p class="large-copy">
+          Acreditamos que uma festa bonita não precisa ser excessiva. Ela precisa ser
+          coerente, delicada e cheia de significado.
+        </p>
+        <div class="manifesto-text">
+          <p>
+            Na Karteem, cada peça nasce do equilíbrio entre estética, funcionalidade e
+            afeto. Criamos composições visuais elegantes para mães, famílias,
+            decoradores e profissionais de eventos que valorizam qualidade e bom gosto.
+          </p>
+          <p>
+            Do convite à lembrancinha, tudo conversa entre si para criar uma experiência
+            memorável do primeiro contato ao último detalhe da mesa.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section collections" id="colecoes">
+      <div class="section-heading reveal">
+        <div>
+          <span class="section-label">O que criamos</span>
+          <h2>Uma experiência completa para cada celebração.</h2>
+        </div>
+        <p>Projetos personalizados com linguagem visual consistente e acabamento profissional.</p>
+      </div>
+
+      <div class="collection-grid">
+        <article class="collection-card reveal">
+          <span>01</span>
+          <h3>Topos de bolo</h3>
+          <p>Peças personalizadas com nome, idade, tema e elementos exclusivos.</p>
+        </article>
+        <article class="collection-card reveal">
+          <span>02</span>
+          <h3>Papelaria de festa</h3>
+          <p>Convites, tags, adesivos, bandeirolas, rótulos e itens coordenados.</p>
+        </article>
+        <article class="collection-card reveal">
+          <span>03</span>
+          <h3>Lembranças personalizadas</h3>
+          <p>Embalagens e presentes que prolongam a experiência da celebração.</p>
+        </article>
+        <article class="collection-card reveal">
+          <span>04</span>
+          <h3>Projetos para parceiros</h3>
+          <p>Soluções sob demanda para decoradores, buffets e organizadores de eventos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section process">
+      <div class="section-heading reveal">
+        <div>
+          <span class="section-label">Nosso processo</span>
+          <h2>Simples, próximo e cuidadosamente pensado.</h2>
+        </div>
+      </div>
+      <div class="process-list">
+        <div class="process-item reveal"><strong>01</strong><span>Entendimento do tema e da proposta da festa</span></div>
+        <div class="process-item reveal"><strong>02</strong><span>Definição dos itens, cores e estilo visual</span></div>
+        <div class="process-item reveal"><strong>03</strong><span>Criação e aprovação da arte personalizada</span></div>
+        <div class="process-item reveal"><strong>04</strong><span>Produção, acabamento e entrega</span></div>
+      </div>
+    </section>
+
+    <section class="partner-section" id="parceiros">
+      <div class="partner-copy reveal">
+        <span class="eyebrow">Para clientes e parceiros</span>
+        <h2>Vamos criar algo especial para a sua próxima celebração?</h2>
+        <p>
+          Conte um pouco sobre o seu projeto. A Karteem entra em contato para entender
+          os detalhes e indicar a melhor solução.
+        </p>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <label>
+          Nome
+          <input type="text" name="nome" placeholder="Seu nome" required />
+        </label>
+        <label>
+          WhatsApp
+          <input type="tel" name="telefone" placeholder="(11) 99999-9999" required />
+        </label>
+        <label>
+          Tipo de projeto
+          <select name="tipo" required>
+            <option value="">Selecione</option>
+            <option>Festa infantil</option>
+            <option>Festa adulta</option>
+            <option>Kit personalizado</option>
+            <option>Parceria profissional</option>
+          </select>
+        </label>
+        <label>
+          Mensagem
+          <textarea name="mensagem" rows="4" placeholder="Tema, data do evento e itens desejados"></textarea>
+        </label>
+        <button class="button button-primary" type="submit">Enviar solicitação</button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <a href="index.html" class="brand footer-brand">
+        <span class="brand-mark">K</span>
+        <span class="brand-name">Karteem</span>
+      </a>
+      <p>Personalizados para festas com estética, cuidado e significado.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#colecoes">Coleções</a>
+      <a href="onde-estamos.html">Onde estamos</a>
+      <a href="#parceiros">Contato</a>
+    </div>
+    <span class="copyright">© 2026 Karteem</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#02030a">
+  <meta name="description" content="FBR WebCreation — explore projetos em um universo digital interativo.">
+  <title>FBR WebCreation — Digital Universe</title>
+  <link rel="icon" href="assets/fbr-emblem.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <canvas id="universe" aria-label="Universo interativo de projetos"></canvas>
+  <div class="noise"></div>
+  <div class="vignette"></div>
+
+  <section class="intro" id="intro">
+    <img src="assets/fbr-logo-transparente.png" alt="FBR WebCreation" class="intro-logo">
+    <span class="eyebrow">DIGITAL UNIVERSE / 2026</span>
+    <h1>Explore um universo<br>de experiências digitais.</h1>
+    <p>Cada planeta é um projeto. Mova o cursor pelo espaço, aproxime-se e entre no mundo que mais combina com sua marca.</p>
+    <button id="enterUniverse" class="enter-button"><span>Entrar no universo</span><i>↗</i></button>
+  </section>
+
+  <div class="hud" id="hud">
+    <div class="brand-mark"><img src="assets/fbr-logo-transparente.png" alt="FBR WebCreation"></div>
+    <div class="coordinates"><span id="coordinates">X 000 / Y 000</span><small>ARRASTE PARA EXPLORAR</small></div>
+    <div class="counter"><span id="projectCounter">01 / 09</span><small>MUNDOS DIGITAIS</small></div>
+  </div>
+
+  <div class="hint" id="hint">
+    <span class="mouse-icon"></span>
+    <p>Arraste para navegar<br>Clique em um planeta para entrar</p>
+  </div>
+
+  <article class="planet-label" id="planetLabel">
+    <span id="labelCategory"></span>
+    <strong id="labelTitle"></strong>
+    <small>CLIQUE PARA EXPLORAR ↗</small>
+  </article>
+
+  <section class="world" id="world" aria-hidden="true">
+    <div class="world-bg" id="worldBg"></div>
+    <div class="world-overlay"></div>
+    <button class="back-universe" id="backUniverse"><span>←</span> Voltar ao universo</button>
+
+    <div class="world-content">
+      <span class="world-number" id="worldNumber">01</span>
+      <div class="world-copy">
+        <span class="world-category" id="worldCategory"></span>
+        <h2 id="worldTitle"></h2>
+        <p id="worldDescription"></p>
+        <div class="world-tags" id="worldTags"></div>
+        <div class="world-actions">
+          <a id="openDemo" class="action primary" target="_blank">Abrir projeto <span>↗</span></a>
+          <a id="requestSimilar" class="action ghost" target="_blank">Quero um site assim</a>
+        </div>
+      </div>
+      <div class="world-preview">
+        <div class="browser">
+          <div class="browser-top"><i></i><i></i><i></i><span id="browserUrl">fbrwebcreation.com/projeto</span></div>
+          <iframe id="projectFrame" title="Prévia do projeto" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <div class="world-nav">
+      <button id="previousWorld">← Mundo anterior</button>
+      <span id="worldPosition">01 / 09</span>
+      <button id="nextWorld">Próximo mundo →</button>
+    </div>
+  </section>
+
+  <div class="mobile-controls" id="mobileControls">
+    <button id="mobileLeft">←</button>
+    <button id="mobileUp">↑</button>
+    <button id="mobileDown">↓</button>
+    <button id="mobileRight">→</button>
+  </div>
+
+  <div class="loading" id="loading">
+    <div class="loading-logo">FBR</div>
+    <div class="loading-line"><i></i></div>
+    <span>INICIALIZANDO O UNIVERSO</span>
+  </div>
+
+  <script src="portfolio.js"></script>
+</body>
+</html>

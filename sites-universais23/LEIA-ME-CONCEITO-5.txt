@@ -1,0 +1,14 @@
+FBR WEBCREATION — CONCEITO 5 / CATÁLOGO CINEMATOGRÁFICO
+
+FUNCIONALIDADES
+- Hero em destaque.
+- Fileiras horizontais por categoria.
+- Carrossel por mouse, touch e botões.
+- Expansão dos projetos em tela cheia.
+- Botões para abrir a demonstração e solicitar orçamento.
+- Todos os projetos continuam incluídos nas pastas numeradas.
+
+PUBLICAÇÃO
+Netlify: arraste a pasta sites-universais inteira.
+Hostinger, GoDaddy ou cPanel: envie todo o conteúdo para public_html.
+Arquivo inicial: index.html.

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Calixto's Restaurante — café da manhã, almoço, bolos artesanais e experiências para toda a família." />
+  <title>Calixto's | Restaurante, Café da Manhã e Bolos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">Pedidos e reservas: <a href="https://wa.me/5511990034966" target="_blank" rel="noopener">(11) 99003-4966</a></div>
+  <header class="header">
+    <a class="brand" href="#inicio" aria-label="Calixto's início">
+      <span class="brand-mark">C</span>
+      <span><strong>Calixto’s</strong><small>Restaurante & Café</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+    <nav class="nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#bolos">Bolos</a>
+      <a href="#cafe">Café da manhã</a>
+      <a class="nav-highlight" href="espeto.html">Espeto Calixto’s</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Sabor de casa, cuidado em cada detalhe</span>
+        <h1>Um restaurante para todos os momentos do seu dia.</h1>
+        <p>Do café da manhã ao almoço, passando pelos bolos artesanais e aquele encontro especial em família.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cardapio">Ver cardápio</a>
+          <a class="btn btn-secondary" href="espeto.html">Conhecer o Espeto</a>
+        </div>
+        <div class="hero-trust">
+          <span>✓ Café fresco</span><span>✓ Comida feita na hora</span><span>✓ Encomendas de bolos</span>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-main-card photo-breakfast">
+          <span class="photo-label">Café da manhã todos os dias</span>
+        </div>
+        <div class="floating-card cake-card">🍰 <strong>Bolos sob encomenda</strong></div>
+        <div class="floating-card lunch-card">🍛 <strong>Almoço completo</strong></div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <article><strong>3</strong><span>experiências em um só lugar</span></article>
+      <article><strong>100%</strong><span>preparo com carinho</span></article>
+      <article><strong>Todos os dias</strong><span>café, almoço e encomendas</span></article>
+    </section>
+
+    <section class="section split" id="sobre">
+      <div class="section-image photo-restaurant reveal"></div>
+      <div class="section-copy reveal">
+        <span class="eyebrow">Nossa essência</span>
+        <h2>Receitas simples, saborosas e cheias de memória.</h2>
+        <p>O Calixto’s nasceu para ser aquele lugar gostoso de voltar: mesa bem servida, atendimento próximo e um cardápio que acompanha diferentes momentos do dia.</p>
+        <p>Além do restaurante, preparamos bolos artesanais para celebrações e mantemos uma operação exclusiva de espetos, o <strong>Espeto Calixto’s</strong>.</p>
+        <a class="text-link" href="espeto.html">Visitar a página do Espeto Calixto’s →</a>
+      </div>
+    </section>
+
+    <section class="section" id="cardapio">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Cardápio principal</span>
+        <h2>Escolha seu momento no Calixto’s</h2>
+        <p>Filtre por categoria, adicione ao pedido e envie tudo pelo WhatsApp.</p>
+      </div>
+
+      <div class="menu-toolbar reveal">
+        <div class="menu-filters" role="tablist">
+          <button class="filter active" data-filter="todos">Todos</button>
+          <button class="filter" data-filter="cafe">Café da manhã</button>
+          <button class="filter" data-filter="almoco">Almoço</button>
+          <button class="filter" data-filter="bolo">Bolos</button>
+          <button class="filter" data-filter="bebida">Bebidas</button>
+        </div>
+        <input id="menuSearch" type="search" placeholder="Buscar no cardápio..." aria-label="Buscar no cardápio" />
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="section feature-section" id="cafe">
+      <div class="feature-content reveal">
+        <span class="eyebrow light">Comece bem o dia</span>
+        <h2>Café da manhã Calixto’s</h2>
+        <p>Pães, bolos, mistos, tapiocas, frutas, café passado na hora e combos para quem quer praticidade sem abrir mão do sabor.</p>
+        <ul>
+          <li>Combos individuais e para duas pessoas</li>
+          <li>Opções doces e salgadas</li>
+          <li>Atendimento no salão e retirada</li>
+        </ul>
+        <a class="btn btn-light" href="#cardapio">Ver opções</a>
+      </div>
+      <div class="feature-visual photo-coffee reveal"></div>
+    </section>
+
+    <section class="section cakes" id="bolos">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Bolos e celebrações</span>
+        <h2>Feitos para transformar qualquer momento em festa.</h2>
+      </div>
+      <div class="cake-grid">
+        <article class="cake-item reveal"><div class="cake-photo cake-chocolate"></div><h3>Chocolate intenso</h3><p>Massa fofinha, recheio cremoso e acabamento artesanal.</p></article>
+        <article class="cake-item reveal"><div class="cake-photo cake-strawberry"></div><h3>Morango com creme</h3><p>Leve, delicado e perfeito para aniversários e encontros.</p></article>
+        <article class="cake-item reveal"><div class="cake-photo cake-celebration"></div><h3>Bolo personalizado</h3><p>Escolha tamanho, massa, recheio e decoração.</p></article>
+      </div>
+      <div class="cake-cta reveal">
+        <div><strong>Vai comemorar?</strong><span>Faça sua encomenda com antecedência.</span></div>
+        <a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5511990034966?text=Olá!%20Gostaria%20de%20fazer%20uma%20encomenda%20de%20bolo%20no%20Calixto's.">Encomendar bolo</a>
+      </div>
+    </section>
+
+    <section class="section espeto-callout reveal">
+      <div>
+        <span class="eyebrow light">Uma experiência à parte</span>
+        <h2>Espeto Calixto’s</h2>
+        <p>Espetos preparados na brasa, acompanhamentos e combos em uma página exclusiva.</p>
+      </div>
+      <a class="btn btn-light" href="espeto.html">Abrir página do Espeto</a>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="contact-copy reveal">
+        <span class="eyebrow">Visite o Calixto’s</span>
+        <h2>Boa comida pede boa companhia.</h2>
+        <p>Entre em contato para reservas, encomendas, eventos ou pedidos.</p>
+        <div class="contact-list">
+          <span><strong>WhatsApp</strong> (11) 99003-4966</span>
+          <span><strong>Horário</strong> Todos os dias, das 7h às 22h</span>
+          <span><strong>Endereço</strong> Rua Exemplo, 123 — São Paulo/SP</span>
+        </div>
+      </div>
+      <form class="reservation-form reveal" id="reservationForm">
+        <h3>Reserve sua mesa</h3>
+        <div class="form-row"><input id="resName" required placeholder="Seu nome" /><input id="resPhone" required placeholder="Telefone" /></div>
+        <div class="form-row"><input id="resDate" required type="date" /><select id="resTime" required><option value="">Horário</option><option>08:00</option><option>09:30</option><option>12:00</option><option>13:30</option><option>18:30</option><option>20:00</option></select></div>
+        <div class="form-row"><select id="resPeople" required><option value="">Pessoas</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select><select id="resOccasion"><option>Reserva comum</option><option>Aniversário</option><option>Encontro em família</option><option>Evento empresarial</option></select></div>
+        <textarea id="resNote" placeholder="Observações"></textarea>
+        <button class="btn btn-primary" type="submit">Reservar pelo WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+    <div class="cart-header"><div><small>Seu pedido</small><h3>Calixto’s</h3></div><button id="closeCart" aria-label="Fechar carrinho">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="order-fields">
+        <input id="customerName" placeholder="Seu nome" />
+        <select id="orderType"><option>Retirada</option><option>Entrega</option></select>
+        <input id="orderAddress" placeholder="Endereço (se entrega)" />
+        <select id="payment"><option>Pix</option><option>Dinheiro</option><option>Cartão</option></select>
+      </div>
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+      <button class="btn btn-primary full" id="checkoutBtn">Enviar pedido pelo WhatsApp</button>
+    </div>
+  </aside>
+  <button class="cart-fab" id="openCart" aria-label="Abrir pedido">🛒 <span id="cartCount">0</span></button>
+  <a class="whatsapp-fab" href="https://wa.me/5511990034966" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+
+  <footer class="footer">
+    <div class="brand footer-brand"><span class="brand-mark">C</span><span><strong>Calixto’s</strong><small>Restaurante & Café</small></span></div>
+    <p>© 2026 Calixto’s. Sabor para todos os momentos.</p>
+    <a href="espeto.html">Espeto Calixto’s</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

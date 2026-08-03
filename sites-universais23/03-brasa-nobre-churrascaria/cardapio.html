@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100b08">
+  <title>Cardápio Online | Brasa Nobre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+</head>
+<body class="menu-body">
+  <div class="utility-bar"><span>Pedidos online até 22h30</span><a href="https://wa.me/5511990034966">(11) 99003-4966</a></div>
+  <header class="topbar solid"><a class="brand" href="index.html"><span class="brand-seal">BN</span><span><strong>BRASA NOBRE</strong><small>CHURRASCARIA & FOGO DE CHÃO</small></span></a><button class="menu-toggle" aria-label="Abrir menu">☰</button><nav class="nav"><a href="index.html">Início</a><a class="active" href="cardapio.html">Cardápio</a><a href="reserva.html">Reservas</a><button class="cart-button" id="openCart">Pedido <span id="cartCount">0</span></button></nav></header>
+  <main>
+    <section class="menu-hero"><div><span class="kicker"><i></i> Cardápio online</span><h1>Escolha. Peça.<br><em>Saboreie.</em></h1><p>Monte seu pedido com praticidade e finalize diretamente pelo WhatsApp.</p></div></section>
+    <section class="menu-toolbar"><div class="search-box"><span>⌕</span><input id="menuSearch" type="search" placeholder="Buscar no cardápio..."></div><div class="service-info"><span>⏱ Preparo médio: 35–50 min</span><span>✓ Pedido confirmado pelo WhatsApp</span></div></section>
+    <section class="menu-section-pro"><div class="filters" id="filters"><button class="filter active" data-category="todos">Todos</button><button class="filter" data-category="carnes">Carnes</button><button class="filter" data-category="acompanhamentos">Acompanhamentos</button><button class="filter" data-category="bebidas">Bebidas</button><button class="filter" data-category="sobremesas">Sobremesas</button></div><div class="menu-grid" id="menuGrid"></div></section>
+  </main>
+  <aside class="cart-drawer" id="cartDrawer"><div class="cart-header"><div><small>SEU PEDIDO</small><h2>Carrinho</h2></div><button id="closeCart">✕</button></div><div class="cart-items" id="cartItems"></div><div class="order-fields"><label>Nome<input id="customerName" type="text" placeholder="Seu nome"></label><div class="choice-row"><button class="choice active" data-type="Retirada">Retirada</button><button class="choice" data-type="Entrega">Entrega</button></div><label id="addressField" class="hidden">Endereço<textarea id="customerAddress" rows="2" placeholder="Rua, número, bairro e complemento"></textarea></label><label>Forma de pagamento<select id="payment"><option>Pix</option><option>Dinheiro</option><option>Cartão na entrega</option></select></label><label>Observações<textarea id="orderNotes" rows="2" placeholder="Ponto da carne, retirar ingrediente..."></textarea></label></div><div class="cart-footer"><div class="subtotal"><span>Subtotal</span><strong id="cartTotal">R$ 0,00</strong></div><small class="fee-note">Taxa de entrega calculada no atendimento.</small><button class="btn full" id="finishOrder">Finalizar pedido no WhatsApp</button><button class="clear-cart" id="clearCart">Limpar carrinho</button></div></aside><div class="backdrop" id="backdrop"></div>
+  <div class="toast" id="toast">Item adicionado ao pedido</div>
+  <script src="script.js"></script><script src="menu.js"></script>
+</body></html>

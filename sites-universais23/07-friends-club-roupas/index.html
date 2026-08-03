@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Friends Club — Roupas e Acessórios</title>
+  <meta name="description" content="Loja temática de roupas e acessórios inspirados em sitcoms, café e Nova York." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Patrick+Hand&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">Frete grátis acima de R$ 299 • 5% OFF no Pix • Troca fácil</div>
+
+  <header class="header">
+    <a href="#inicio" class="logo" aria-label="Friends Club">
+      F<span class="dot red"></span>R<span class="dot blue"></span>I<span class="dot yellow"></span>E<span class="dot red"></span>N<span class="dot blue"></span>D<span class="dot yellow"></span>S
+      <small>CLUB</small>
+    </a>
+
+    <nav id="nav">
+      <a href="#novidades">Novidades</a>
+      <a href="#catalogo">Camisetas</a>
+      <a href="#catalogo">Moletons</a>
+      <a href="#catalogo">Acessórios</a>
+      <a href="#colecoes">Coleções</a>
+    </nav>
+
+    <div class="actions">
+      <button id="searchBtn" aria-label="Buscar">⌕</button>
+      <button id="wishBtn" aria-label="Favoritos">♡ <span id="wishCount">0</span></button>
+      <button id="cartBtn" class="cart">Sacola <span id="cartCount">0</span></button>
+      <button id="menuBtn" class="menu">☰</button>
+    </div>
+  </header>
+
+  <div class="searchbar" id="searchbar">
+    <input id="searchInput" type="search" placeholder="Busque por camiseta, moletom, café..." />
+    <button id="closeSearch">Fechar</button>
+  </div>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="tag">THE ONE WITH THE NEW COLLECTION</span>
+        <h1>Roupas para quem transforma amizade em estilo.</h1>
+        <p>Uma coleção cheia de nostalgia, café, Nova York e referências que todo fã reconhece de longe.</p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#catalogo">Comprar coleção</a>
+          <a class="btn outline" href="#colecoes">Explorar temas</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1200&q=85" alt="Roupas dobradas em estilo casual" />
+        </div>
+        <div class="note note-1">“How you doin’?”</div>
+        <div class="note note-2">Coffee first ☕</div>
+        <div class="badge-round">NEW<br>DROP</div>
+      </div>
+    </section>
+
+    <section class="mood-strip">
+      <span>NEW YORK VIBES</span><span>•</span><span>COFFEE LOVERS</span><span>•</span><span>90'S MOOD</span><span>•</span><span>BEST FRIENDS</span>
+    </section>
+
+    <section class="collections" id="colecoes">
+      <div class="section-title">
+        <span class="tag">COLEÇÕES</span>
+        <h2>Escolha o seu episódio favorito.</h2>
+      </div>
+
+      <div class="collection-grid">
+        <article class="collection purple" data-collection="Central Perk">
+          <span>01</span>
+          <h3>Central Perk</h3>
+          <p>Café, encontros e aquele clima de ponto de encontro favorito.</p>
+          <button>Ver coleção →</button>
+        </article>
+        <article class="collection yellow" data-collection="Nova York">
+          <span>02</span>
+          <h3>Nova York</h3>
+          <p>Peças urbanas para quem carrega Manhattan no coração.</p>
+          <button>Ver coleção →</button>
+        </article>
+        <article class="collection blue" data-collection="Frases Icônicas">
+          <span>03</span>
+          <h3>Frases Icônicas</h3>
+          <p>Referências sutis para quem entende cada piada.</p>
+          <button>Ver coleção →</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalogo">
+      <div class="catalog-head">
+        <div>
+          <span class="tag">SHOP</span>
+          <h2>Seu próximo look favorito.</h2>
+        </div>
+        <p>Modelagens confortáveis, estampas marcantes e peças para usar em qualquer episódio da vida.</p>
+      </div>
+
+      <div class="filters">
+        <div class="filter-buttons">
+          <button class="filter active" data-category="Todos">Todos</button>
+          <button class="filter" data-category="Camiseta">Camisetas</button>
+          <button class="filter" data-category="Moletom">Moletons</button>
+          <button class="filter" data-category="Acessório">Acessórios</button>
+        </div>
+        <select id="sort">
+          <option value="featured">Mais relevantes</option>
+          <option value="low">Menor preço</option>
+          <option value="high">Maior preço</option>
+          <option value="new">Novidades</option>
+        </select>
+      </div>
+
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section class="feature-banner" id="novidades">
+      <div class="feature-copy">
+        <span class="tag light">DROP LIMITADO</span>
+        <h2>The one with the perfect hoodie.</h2>
+        <p>Moletom macio, modelagem oversized e uma estampa que fala por você.</p>
+        <a href="#catalogo" class="btn light-btn">Ver lançamento</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=1200&q=85" alt="Moletom casual" />
+    </section>
+
+    <section class="benefits">
+      <article>
+        <strong>01</strong>
+        <h3>Estilo com personalidade</h3>
+        <p>Peças pensadas para fãs que gostam de referências criativas.</p>
+      </article>
+      <article>
+        <strong>02</strong>
+        <h3>Conforto de verdade</h3>
+        <p>Tecidos macios e modelagens fáceis de usar no dia a dia.</p>
+      </article>
+      <article>
+        <strong>03</strong>
+        <h3>Presente perfeito</h3>
+        <p>Opções para surpreender aquela pessoa que sabe todas as falas.</p>
+      </article>
+    </section>
+
+    <section class="newsletter">
+      <div>
+        <span class="tag">THE ONE WITH THE DISCOUNT</span>
+        <h2>Entre para o clube.</h2>
+        <p>Receba lançamentos, cupons e coleções especiais.</p>
+      </div>
+      <form id="newsletterForm">
+        <input id="nameInput" type="text" placeholder="Seu nome" required>
+        <input id="phoneInput" type="tel" placeholder="Seu WhatsApp" required>
+        <button class="btn primary" type="submit">Quero entrar</button>
+      </form>
+    </section>
+  </main>
+
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <div>
+        <span class="tag">SUA SACOLA</span>
+        <h3>Seus escolhidos</h3>
+      </div>
+      <button id="closeCart">×</button>
+    </div>
+    <div class="drawer-content" id="cartItems"></div>
+    <div class="drawer-footer">
+      <div><span>Subtotal</span><strong id="cartTotal">R$ 0,00</strong></div>
+      <button id="checkoutBtn" class="btn primary full">Finalizar pelo WhatsApp</button>
+      <small>O frete será combinado no atendimento.</small>
+    </div>
+  </aside>
+
+  <aside class="drawer" id="wishDrawer">
+    <div class="drawer-header">
+      <div>
+        <span class="tag">FAVORITOS</span>
+        <h3>Sua lista</h3>
+      </div>
+      <button id="closeWish">×</button>
+    </div>
+    <div class="drawer-content" id="wishItems"></div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <a class="whatsapp" href="https://wa.me/5511990034966" target="_blank">WhatsApp</a>
+
+  <footer>
+    <div>
+      <a href="#inicio" class="logo footer-logo">
+        F<span class="dot red"></span>R<span class="dot blue"></span>I<span class="dot yellow"></span>E<span class="dot red"></span>N<span class="dot blue"></span>D<span class="dot yellow"></span>S
+        <small>CLUB</small>
+      </a>
+      <p>Moda temática para quem nunca pula a abertura.</p>
+    </div>
+    <div>
+      <strong>Comprar</strong>
+      <a href="#catalogo">Camisetas</a>
+      <a href="#catalogo">Moletons</a>
+      <a href="#catalogo">Acessórios</a>
+    </div>
+    <div>
+      <strong>Ajuda</strong>
+      <a href="#">Trocas e devoluções</a>
+      <a href="#">Entrega</a>
+      <a href="#">Formas de pagamento</a>
+    </div>
+    <div>
+      <strong>Atendimento</strong>
+      <span>(11) 99003-4966</span>
+      <span>Seg. a sáb., 9h às 18h</span>
+    </div>
+    <div class="copyright">Projeto demonstrativo de loja temática. Marcas, nomes e referências pertencem aos respectivos titulares.</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Espeto Calixto's — espetos, combos e acompanhamentos na brasa.">
+  <title>Espeto Calixto's | Brasa Nordestina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="espeto-page">
+  <div class="cordel-strip fire-strip">🔥 HOJE TEM BRASA • ESPETO BEM SERVIDO • MOLHO DA CASA 🔥</div>
+  <header class="header dark-header">
+    <a href="espeto.html" class="brand"><span class="brand-sun">🔥</span><span><strong>Espeto Calixto’s</strong><small>Brasa & sabor</small></span></a>
+    <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+    <nav class="nav"><a href="#espetos">Espetos</a><a href="#combos">Combos</a><a href="#pedido">Como pedir</a><a class="back-link" href="index.html">← Voltar ao Restaurante</a></nav>
+  </header>
+  <main>
+    <section class="espeto-hero">
+      <div class="espeto-hero-copy reveal"><span class="stamp fire-stamp">É na brasa, visse?</span><h1>Espeto caprichado,<br><em>fogo aceso</em><br>e fome resolvida.</h1><p>Escolha seus espetos, monte o combo e mande o pedido direto para o WhatsApp.</p><a class="btn btn-fire" href="#espetos">Ver espetos</a></div>
+      <div class="espeto-hero-art reveal"><div class="fire-circle">🔥</div><div class="skewer-lines"><span></span><span></span><span></span></div><p>Assado na hora.<br>Servido sem miséria.</p></div>
+    </section>
+    <section class="section dark-menu" id="espetos">
+      <div class="section-title reveal"><span class="kicker light">Cardápio da brasa</span><h2>Escolha seus espetos.</h2><p>Use os filtros para encontrar seu favorito.</p></div>
+      <div class="menu-controls reveal"><input id="searchInput" type="search" placeholder="Buscar carne, frango, queijo..."><div class="filters"><button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="carne">Carnes</button><button class="filter" data-filter="frango">Frango</button><button class="filter" data-filter="especial">Especiais</button><button class="filter" data-filter="acompanhamento">Acompanhamentos</button></div></div>
+      <div class="menu-grid espeto-grid" id="menuGrid"></div>
+    </section>
+    <section class="section combo-section" id="combos"><div class="section-title reveal"><span class="kicker">Pra dividir ou matar a fome</span><h2>Combos do Calixto’s</h2></div><div class="combo-grid reveal"><article><span>1 pessoa</span><h3>Combo Cabra da Peste</h3><p>2 espetos + farofa + vinagrete + refrigerante lata</p><strong>R$ 29,90</strong><button class="btn btn-fire quick-add" data-id="combo1">Adicionar</button></article><article class="featured"><span>Mais pedido</span><h3>Combo Família Arretada</h3><p>8 espetos + mandioca + farofa + vinagrete + refrigerante 2L</p><strong>R$ 109,90</strong><button class="btn btn-fire quick-add" data-id="combo2">Adicionar</button></article><article><span>2 pessoas</span><h3>Combo Dupla da Brasa</h3><p>4 espetos + mandioca + farofa + 2 refrigerantes</p><strong>R$ 57,90</strong><button class="btn btn-fire quick-add" data-id="combo3">Adicionar</button></article></div></section>
+    <section class="section steps" id="pedido"><div class="section-title reveal"><span class="kicker light">É fácil demais</span><h2>Seu pedido em três passos</h2></div><div class="steps-grid reveal"><article><b>1</b><h3>Escolha</h3><p>Adicione espetos, acompanhamentos e combos.</p></article><article><b>2</b><h3>Confira</h3><p>Informe retirada ou entrega e a forma de pagamento.</p></article><article><b>3</b><h3>Mande</h3><p>O pedido chega formatado no WhatsApp.</p></article></div></section>
+  </main>
+  <button class="cart-fab fire-fab" id="cartFab">🛒 <span id="cartCount">0</span></button>
+  <aside class="cart dark-cart" id="cart" aria-hidden="true"><div class="cart-head"><div><small>Seu pedido</small><h3>Pedido da Brasa</h3></div><button id="closeCart">×</button></div><div id="cartItems" class="cart-items"></div><div class="checkout-fields"><input id="customerName" placeholder="Seu nome"><select id="deliveryType"><option value="Retirada">Retirada no local</option><option value="Entrega">Entrega</option></select><input id="address" placeholder="Endereço para entrega" class="hidden"><select id="payment"><option>Pix</option><option>Dinheiro</option><option>Cartão</option></select><textarea id="notes" placeholder="Ponto da carne e observações"></textarea></div><div class="cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div><button class="btn btn-whatsapp" id="checkoutBtn">Enviar no WhatsApp</button></aside>
+  <footer class="dark-footer"><strong>Espeto Calixto’s</strong><span>Uma experiência do Calixto’s Restaurante.</span><a href="index.html">Voltar ao site principal</a></footer>
+  <script>window.ESPETO_MODE = true;</script><script src="script.js"></script>
+</body>
+</html>

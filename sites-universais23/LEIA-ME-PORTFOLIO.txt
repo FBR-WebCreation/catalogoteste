@@ -1,0 +1,10 @@
+PORTFÓLIO UNIVERSAL DE SITES
+
+PUBLICAÇÃO RÁPIDA
+- Netlify: arraste a pasta sites-universais inteira para app.netlify.com/drop
+- Hostinger/GoDaddy/cPanel: envie todo o conteúdo desta pasta para public_html
+- O arquivo index.html deve ficar na raiz publicada.
+
+O portfólio abre cada projeto demonstrativo por meio das subpastas existentes.
+Não altere os nomes das subpastas sem atualizar portfolio.js.
+As imagens demonstrativas são carregadas externamente e precisam de internet.

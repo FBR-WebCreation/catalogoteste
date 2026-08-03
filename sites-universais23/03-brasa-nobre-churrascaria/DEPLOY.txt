@@ -1,0 +1,12 @@
+NETLIFY
+1. Entre em app.netlify.com/drop.
+2. Arraste esta pasta inteira.
+
+HOSTINGER / GODADDY / CPANEL
+1. Abra o Gerenciador de Arquivos.
+2. Entre em public_html.
+3. Envie TODO o conteúdo desta pasta, incluindo index.html.
+4. Não envie apenas o ZIP sem extrair.
+
+OUTRAS HOSPEDAGENS ESTÁTICAS
+Publique esta pasta como diretório raiz do site.

@@ -1,0 +1,16 @@
+FBR WEBCREATION — DIGITAL PLAYGROUND SEM NAVEGAÇÃO
+
+Esta versão remove completamente:
+- barra de navegação;
+- menu flutuante;
+- menu em tela cheia;
+- indicador lateral de projetos;
+- botões fixos sobre a experiência.
+
+A navegação acontece exclusivamente pelo scroll.
+Cada projeto continua ocupando uma cena inteira.
+
+PUBLICAÇÃO
+Netlify: arraste a pasta sites-universais inteira.
+Hostinger/GoDaddy/cPanel: envie o conteúdo da pasta para public_html.
+Arquivo inicial: index.html.

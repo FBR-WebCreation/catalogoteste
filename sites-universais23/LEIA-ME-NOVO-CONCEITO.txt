@@ -1,0 +1,11 @@
+FBR WEBCREATION — PORTFÓLIO CINEMÁTICO
+
+Novo modelo desenvolvido do zero.
+Estética: escura, minimalista, tecnológica e premium.
+
+PUBLICAÇÃO:
+Netlify: arraste a pasta sites-universais.
+Hostinger, GoDaddy ou cPanel: envie o conteúdo para public_html.
+Arquivo inicial: index.html.
+
+Todos os projetos demonstrativos estão incluídos nas pastas numeradas.

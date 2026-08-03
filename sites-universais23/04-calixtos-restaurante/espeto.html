@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Espeto Calixto's — espetos na brasa, porções e combos." />
+  <title>Espeto Calixto's | Brasa, Sabor e Encontro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="espeto-page">
+  <div class="topbar dark">Espetos preparados na brasa • Pedidos: <a href="https://wa.me/5511990034966">(11) 99003-4966</a></div>
+  <header class="header espeto-header">
+    <a class="brand espeto-brand" href="espeto.html"><span class="brand-mark flame">🔥</span><span><strong>Espeto Calixto’s</strong><small>Brasa & Sabor</small></span></a>
+    <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+    <nav class="nav"><a href="index.html">Calixto’s Restaurante</a><a href="#espetos">Espetos</a><a href="#combos">Combos</a><a href="#pedido">Pedido</a><a href="#contato">Contato</a></nav>
+  </header>
+
+  <main>
+    <section class="espeto-hero">
+      <div class="espeto-overlay"></div>
+      <div class="espeto-hero-content reveal">
+        <span class="eyebrow fire">Fogo, tempero e ponto certo</span>
+        <h1>O sabor da brasa<br>do jeito que você gosta.</h1>
+        <p>Espetos suculentos, porções generosas e combos para dividir.</p>
+        <div class="hero-actions"><a class="btn btn-fire" href="#espetos">Ver espetos</a><a class="btn btn-outline-light" href="index.html">Voltar ao restaurante</a></div>
+      </div>
+    </section>
+
+    <section class="espeto-benefits">
+      <article><strong>Brasa de verdade</strong><span>Preparo na hora</span></article>
+      <article><strong>Mais de 12 opções</strong><span>Carnes, frango e queijo</span></article>
+      <article><strong>Combos completos</strong><span>Para comer sozinho ou dividir</span></article>
+    </section>
+
+    <section class="section dark-section" id="espetos">
+      <div class="section-heading reveal"><span class="eyebrow fire">Cardápio da brasa</span><h2>Escolha seus espetos</h2><p>Adicione ao pedido e finalize pelo WhatsApp.</p></div>
+      <div class="menu-toolbar dark-toolbar reveal">
+        <div class="menu-filters"><button class="filter active" data-espeto-filter="todos">Todos</button><button class="filter" data-espeto-filter="carne">Carnes</button><button class="filter" data-espeto-filter="frango">Frango</button><button class="filter" data-espeto-filter="especial">Especiais</button><button class="filter" data-espeto-filter="acomp">Acompanhamentos</button></div>
+        <input id="espetoSearch" type="search" placeholder="Buscar espeto..." />
+      </div>
+      <div class="menu-grid espeto-grid" id="espetoGrid"></div>
+    </section>
+
+    <section class="section combo-section" id="combos">
+      <div class="section-heading reveal"><span class="eyebrow fire">Mais por menos</span><h2>Combos Calixto’s</h2></div>
+      <div class="combo-grid">
+        <article class="combo-card reveal"><span class="combo-tag">Individual</span><h3>Combo Brasa 1</h3><p>2 espetos + arroz + vinagrete + farofa.</p><strong>R$ 29,90</strong><button class="btn btn-fire combo-add" data-name="Combo Brasa 1" data-price="29.90">Adicionar</button></article>
+        <article class="combo-card featured reveal"><span class="combo-tag">Mais pedido</span><h3>Combo Brasa 2</h3><p>4 espetos + arroz + vinagrete + farofa + refrigerante 1L.</p><strong>R$ 59,90</strong><button class="btn btn-fire combo-add" data-name="Combo Brasa 2" data-price="59.90">Adicionar</button></article>
+        <article class="combo-card reveal"><span class="combo-tag">Família</span><h3>Combo Brasa 3</h3><p>8 espetos + 2 acompanhamentos + refrigerante 2L.</p><strong>R$ 109,90</strong><button class="btn btn-fire combo-add" data-name="Combo Brasa 3" data-price="109.90">Adicionar</button></article>
+      </div>
+    </section>
+
+    <section class="section espeto-order" id="pedido">
+      <div class="reveal"><span class="eyebrow fire">Pedido rápido</span><h2>Seu espeto, sua escolha.</h2><p>Monte o pedido, escolha retirada ou entrega e receba a confirmação pelo WhatsApp.</p></div>
+      <button class="btn btn-fire reveal" id="openEspetoCart">Abrir meu pedido</button>
+    </section>
+
+    <section class="section espeto-contact" id="contato">
+      <div><h2>Espeto Calixto’s</h2><p>Todos os dias, das 17h às 23h.</p></div>
+      <a class="btn btn-outline-light" href="https://wa.me/5511990034966" target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </section>
+  </main>
+
+  <aside class="cart-panel dark-cart" id="espetoCartPanel" aria-hidden="true">
+    <div class="cart-header"><div><small>Seu pedido</small><h3>Espeto Calixto’s</h3></div><button id="closeEspetoCart">×</button></div>
+    <div class="cart-items" id="espetoCartItems"></div>
+    <div class="cart-footer"><div class="order-fields"><input id="espetoCustomerName" placeholder="Seu nome"><select id="espetoOrderType"><option>Retirada</option><option>Entrega</option></select><input id="espetoAddress" placeholder="Endereço (se entrega)"><select id="espetoPayment"><option>Pix</option><option>Dinheiro</option><option>Cartão</option></select></div><div class="cart-total"><span>Total</span><strong id="espetoCartTotal">R$ 0,00</strong></div><button class="btn btn-fire full" id="espetoCheckout">Enviar pelo WhatsApp</button></div>
+  </aside>
+  <button class="cart-fab fire-fab" id="espetoCartFab">🔥 <span id="espetoCartCount">0</span></button>
+
+  <footer class="footer espeto-footer"><div class="brand espeto-brand"><span class="brand-mark flame">🔥</span><span><strong>Espeto Calixto’s</strong><small>Brasa & Sabor</small></span></div><p>© 2026 Espeto Calixto’s.</p><a href="index.html">Calixto’s Restaurante</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
